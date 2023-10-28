@@ -14,9 +14,9 @@ The aim is to simplify the uploading workflow for the model zoo website. The cur
 - If everything passes, one of the admin member will merge the repo, the new record will be integrated, see [file changes example](https://github.com/bioimage-io/collection-bioimage-io/pull/638/files).
 - If it fails, we will need to contact the model uploader, via github or email to instruct them to correct their model and upload again. Since zenodo only allows create new version, a new version of the model have to be uploaded and we close the current PR (mark the current version as blocked), then the CI will run to discover the new record, the whole process starts again.
 
-![Untitled](BioImage%20Model%20Zoo%20Uploader%20b1185248c9694ec19affbcdf3b6435ab/Untitled.png)
+![image](https://github.com/jmetz/bioimage.io/assets/1950756/d33d76eb-7ca6-468e-b985-bb6c443111dd)
 
-![Untitled](BioImage%20Model%20Zoo%20Uploader%20b1185248c9694ec19affbcdf3b6435ab/Untitled%201.png)
+![image](https://github.com/jmetz/bioimage.io/assets/1950756/ee8e9c6f-ab5a-450d-a905-fa5c51222127)
 
 ## Issue of the current uploading
 
@@ -61,7 +61,8 @@ Suggestion for the implementation (by Wei):
 
 The workflow looks like this:
 
-![Untitled](BioImage%20Model%20Zoo%20Uploader%20b1185248c9694ec19affbcdf3b6435ab/Untitled%202.png)
+![image](https://github.com/jmetz/bioimage.io/assets/1950756/30d222ba-8ae7-47d6-a93e-be638c6ef8e2)
+
 
 ## MVP
 
